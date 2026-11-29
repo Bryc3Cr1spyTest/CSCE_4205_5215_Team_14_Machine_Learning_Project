@@ -12,7 +12,7 @@ This guide explains how to load the data and use the shared evaluator.
 | 1D CNN | `'raw'` | `Evaluator`, `make_model_fn`, `evaluate_cv`, `evaluate_test`, `evaluate_removed_channel`|
 
 ## Loading Data
-Below is an example of loading training data with the `'eng'` engineered features. Use this for loading training data, the `Evaluator` handles testing data loading. 
+Below is an example of loading training data with the `'eng'` engineered features. Only do this if needing custom data loading. The `Evaluator` handles standard training and testing data loading. 
 ```python
 from data_preparation.data_preparation import load_split
 
