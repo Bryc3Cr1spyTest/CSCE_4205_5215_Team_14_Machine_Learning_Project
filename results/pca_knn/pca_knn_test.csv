@@ -1,0 +1,2 @@
+timestamp,model_name,feat_type,split,fold,removed_channel,n_train,n_val,accuracy,macro_f1,f1_gap,train_time,inference_time,seed,f1_WALKING,f1_WALKING_UPSTAIRS,f1_WALKING_DOWNSTAIRS,f1_SITTING,f1_STANDING,f1_LAYING,standardize,n_components,whiten,n_neighbors,weights
+2026-11-30T13:12:44,pca_knn,eng,test,,none,7352,2947,0.9022734984730234,0.8988466249503432,,0.24498650000896305,0.3163690000073984,14,0.907735321528425,0.9006342494714588,0.8563899868247694,0.8483516483516483,0.8818342151675485,0.9981343283582089,False,0.99,False,15,uniform

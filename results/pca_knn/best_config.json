@@ -1,0 +1,7 @@
+{
+  "standardize": false,
+  "n_components": 0.99,
+  "whiten": false,
+  "n_neighbors": 15,
+  "weights": "uniform"
+}

@@ -1,0 +1,10 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "cpu_count": 8,
+  "python_version": "3.14.0",
+  "torch_version": "2.15.0+cpu",
+  "cuda_available": false,
+  "mps_available": false
+}
