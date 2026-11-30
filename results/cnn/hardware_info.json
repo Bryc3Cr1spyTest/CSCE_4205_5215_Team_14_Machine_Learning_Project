@@ -1,0 +1,16 @@
+{
+  "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "processor": "",
+  "cpu_count": 9,
+  "python_version": "3.12.14",
+  "torch_version": "2.15.0+cpu",
+  "cuda_available": false,
+  "mps_available": false,
+  "device": "cpu",
+  "torch_threads": 2,
+  "numpy_version": "2.3.5",
+  "pandas_version": "2.2.3",
+  "sklearn_version": "1.8.0",
+  "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C"
+}
